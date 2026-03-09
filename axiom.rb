@@ -5,21 +5,21 @@
 class Axiom < Formula
   desc "AI-driven behavioral tests for your codebase"
   homepage "https://github.com/k15z/axiom"
-  version "0.1.2"
+  version "0.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/k15z/axiom/releases/download/v0.1.2/axiom_0.1.2_darwin_amd64.tar.gz"
-      sha256 "7f504c377719aaecf3d4eebd3d0d8e4549f0144055ad5835e63e0a51b38bf069"
+      url "https://github.com/k15z/axiom/releases/download/v0.1.3/axiom_0.1.3_darwin_amd64.tar.gz"
+      sha256 "06f4a337ea8a5e757b930d665a92086b00cb5cc2f2a7c37f3b481b8173430d62"
 
       define_method(:install) do
         bin.install "axiom"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/k15z/axiom/releases/download/v0.1.2/axiom_0.1.2_darwin_arm64.tar.gz"
-      sha256 "258e538a08a593f31e4fee38631f91c65ca850bd32231b7b1ddba78094a306a8"
+      url "https://github.com/k15z/axiom/releases/download/v0.1.3/axiom_0.1.3_darwin_arm64.tar.gz"
+      sha256 "64c4f9da00f93d0910a48a82faec04f11e55d230f67220e79f185209b68f6fe9"
 
       define_method(:install) do
         bin.install "axiom"
@@ -29,15 +29,15 @@ class Axiom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/k15z/axiom/releases/download/v0.1.2/axiom_0.1.2_linux_amd64.tar.gz"
-      sha256 "eb848ef979c49def82d482b083e814b4c4fe38d077e2e40ef0d4b1888e4b8aae"
+      url "https://github.com/k15z/axiom/releases/download/v0.1.3/axiom_0.1.3_linux_amd64.tar.gz"
+      sha256 "3fbc52166adc04e9d83641f51008b5845e41881429d428829eaf3dbc717781ab"
       define_method(:install) do
         bin.install "axiom"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/k15z/axiom/releases/download/v0.1.2/axiom_0.1.2_linux_arm64.tar.gz"
-      sha256 "2dd61f5df278ff15f4e09c9292ce919679f5d0383288bf207b456d406b58a637"
+      url "https://github.com/k15z/axiom/releases/download/v0.1.3/axiom_0.1.3_linux_arm64.tar.gz"
+      sha256 "7a16f97cdaab7ae69d18bd5a723f2a9ea2294be5528a3c6007cbf95eeafa6b45"
       define_method(:install) do
         bin.install "axiom"
       end
